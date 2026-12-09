@@ -18,11 +18,17 @@ main {
   border-radius: 2rem;
 }
 
-h1 {
+h1,
+h2 {
   font-size: 1.5rem;
   font-weight: 700;
   margin: 0;
+}
+h1 {
   color: hsl(241, 100%, 89%);
+}
+h2 {
+  color: hsl(224, 30%, 27%);
 }
 .result {
   background: linear-gradient(hsl(252, 100%, 67%), hsl(241, 81%, 54%));
@@ -51,6 +57,16 @@ h1 {
 .score__total {
   color: hsla(0, 0%, 100%, 0.5);
 }
+.score-value {
+  font-size: 1.25rem;
+
+  color: hsla(224, 30%, 27%, 0.5);
+}
+
+.score-value strong {
+  color: hsl(224, 30%, 27%);
+  font-weight: 800;
+}
 .rating {
   font-size: 2rem;
   font-weight: 700;
@@ -67,28 +83,76 @@ h1 {
   padding: 0;
   display: flex;
   flex-direction: column;
-  gap: 1rem;
+  /* justify-content: space-between; */
+  gap: 2rem;
 }
 .summary li {
+  display: flex;
+  align-items: center;
   padding: 1rem;
   border-radius: 0.75rem;
 }
 .summary li.reaction {
   background: hsl(0, 100%, 67%, 0.1);
-  color:hsl(0, 100%, 67%);
+  color: hsl(0, 100%, 67%);
 }
 .summary li.memory {
   background: hsl(39, 100%, 56%, 0.1);
-  color:hsl(39, 100%, 56%);
+  color: hsl(39, 100%, 56%);
 }
 .summary li.verbal {
   background: hsl(166, 100%, 37%, 0.1);
-  color:hsl(166, 100%, 37%);
+  color: hsl(166, 100%, 37%);
 }
 .summary li.visual {
   background: hsl(234, 85%, 45%, 0.1);
-  color:hsl(234, 85%, 45%); 
+  color: hsl(234, 85%, 45%);
 }
 main > section {
   flex: 1;
+}
+.label {
+  flex: 1;
+  padding-left: 1rem;
+}
+button {
+  background: hsl(224, 30%, 27%);
+  color: hsl(0, 0%, 100%);
+  border: none;
+  border-radius: 2rem;
+  padding: 1rem 2rem;
+  font-family: inherit;
+  width: 100%;
+}
+button:hover {
+  background: linear-gradient(hsl(252, 100%, 67%), hsl(241, 81%, 54%));
+}
+button:focus-visible {
+  outline: 2px solid hsl(241, 81%, 54%);
+  outline-offset: 2px;
+}
+
+/* Media Queries */
+@media (max-width: 46rem) {
+  body {
+    justify-content: flex-start;
+  }
+  main {
+    flex-direction: column;
+    max-width: 100%;
+    border-radius: 0;
+  }
+  .result {
+    border-radius: 0 0 2rem 2rem;
+  }
+}
+
+@media (max-width: 30rem) {
+  .result .score {
+    width: 150px;
+    height: 150px;
+  }
+  .summary ul {
+    gap: 1rem;
+  }
 }
