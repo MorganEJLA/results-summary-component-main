@@ -16,6 +16,7 @@ main {
   width: 100%;
   max-width: 736px;
   border-radius: 2rem;
+  box-shadow: 0 1rem 1rem hsla(224, 31%, 59%, 0.2);
 }
 
 h1,
@@ -131,7 +132,12 @@ button:focus-visible {
   outline: 2px solid hsl(241, 81%, 54%);
   outline-offset: 2px;
 }
-
+footer {
+  text-align: center;
+  font-size: 0.875rem;
+  color: hsl(224, 30%, 27%);
+  margin-top: 2rem;
+}
 /* Media Queries */
 @media (max-width: 46rem) {
   body {
