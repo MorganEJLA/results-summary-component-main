@@ -109,6 +109,10 @@ h2 {
   background: hsl(234, 85%, 45%, 0.1);
   color: hsl(234, 85%, 45%);
 }
+.summary li.creativity {
+  background: hsla(305, 73%, 50%, 0.1);
+  color: hsl(305, 73%, 50%);
+}
 main > section {
   flex: 1;
 }
